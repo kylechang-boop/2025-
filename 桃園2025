@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>桃園 2025：永續與建設綜合報告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <header class="relative bg-blue-900 text-white py-24">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="City Background" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl font-bold mb-4">智慧桃園，永續未來</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">從捷運棕線的 18 分鐘通勤圈，到 2050 淨零轉型的堅定承諾。我們正在建設一座環境共生、科技共享的韌性城市。</p>
+            <button class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+                瀏覽 2025 重點政績
+            </button>
+        </div>
+    </header>
+
+    <section class="py-12 bg-white shadow-lg -mt-10 relative z-20 container mx-auto rounded-lg">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-200">
+            <div>
+                <div class="text-4xl font-bold text-blue-600">456億</div>
+                <div class="text-gray-500 mt-2">捷運棕線核定經費</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-green-600">18分鐘</div>
+                <div class="text-gray-500 mt-2">桃園市區直達新北</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-blue-600">1億+</div>
+                <div class="text-gray-500 mt-2">YouBike 騎乘人次</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-green-600">No.1</div>
+                <div class="text-gray-500 mt-2">北台灣光電設置容量</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <div class="bg-gray-200 h-64 w-full rounded-lg flex items-center justify-center text-gray-500">[捷運棕線示意圖]</div>
+            </div>
+            <div class="md:w-1/2 md:pl-12">
+                <h2 class="text-3xl font-bold mb-6 text-blue-900">軌道建設：開啟 18 分鐘北桃通勤圈</h2>
+                <p class="mb-4 text-lg">捷運棕線計畫已獲中央核定，全長 11.38 公里，設置 7 座車站。不僅縫合北桃生活圈，更導入 TOD 模式帶動沿線商業發展。</p>
+                <ul class="space-y-3">
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 銜接臺鐵桃園站與捷運綠線</li>
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 迴龍站轉乘中和新蘆線、萬大線</li>
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> YouBike 2.0E 電輔車全面導入</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-green-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-green-800">2050 淨零轉型與環境治理</h2>
+                <p class="text-gray-600 mt-4">透過科技與循環經濟，打造永續宜居城市</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow hover:shadow-xl transition">
+                    <i class="fas fa-solar-panel text-4xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">能源轉型</h3>
+                    <p class="text-gray-600">北台灣太陽光電設置第一，推動碳中和資訊平台，協助企業與市民減碳。</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow hover:shadow-xl transition">
+                    <i class="fas fa-recycle text-4xl text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">循環經濟</h3>
+                    <p class="text-gray-600">道路工程大量導入爐碴與再生粒料，落實資源循環再利用。</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow hover:shadow-xl transition">
+                    <i class="fas fa-leaf text-4xl text-green-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">永續產品</h3>
+                    <p class="text-gray-600">推廣「碳吉米」低碳農業產品，讓環保從餐桌開始。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center text-blue-900">社會福祉與全齡照護</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="bg-white border-l-4 border-blue-500 p-6 shadow">
+                <h3 class="text-2xl font-bold mb-4">高齡智慧醫療</h3>
+                <p class="mb-4">全國首創「高齡智慧口腔與吞嚥賦能體驗館」，運用 AI 技術協助長者。</p>
+                <div class="bg-blue-100 p-4 rounded text-blue-800 font-semibold">
+                    實證成效：口腔清潔改善率達 83%
+                </div>
+            </div>
+            <div class="bg-white border-l-4 border-orange-500 p-6 shadow">
+                <h3 class="text-2xl font-bold mb-4">原民返鄉與救災</h3>
+                <p class="mb-4">針對受災族人提供每日 1,000 元返鄉重建津貼，並推動長者依親安置。</p>
+                <div class="bg-orange-100 p-4 rounded text-orange-800 font-semibold">
+                    每戶第一階段最高補助 1 萬元
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-gray-300 py-10">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <h4 class="text-2xl font-bold text-white">桃園市政府</h4>
+                <p class="text-sm mt-2">永續發展與城市建設專案小組</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white">交通建設</a>
+                <a href="#" class="hover:text-white">環境永續</a>
+                <a href="#" class="hover:text-white">社會福利</a>
+                <a href="#" class="hover:text-white">新聞發布</a>
+            </div>
+        </div>
+        <div class="text-center text-sm mt-8 border-t border-gray-700 pt-4">
+            &copy; 2025 Taoyuan City Government. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
